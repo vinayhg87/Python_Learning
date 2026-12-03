@@ -1,5 +1,10 @@
 numlist = [1,2,6,4,7,8,12]
-print(numlist[5])
+
+#sorted(collection) (built-in function): Takes any collection (set, list, tuple) and returns a brand-new sorted list without modifying the original.
+print(sorted(numlist))  #to sort in ascending order
+print(sorted(numlist, reverse=True))  #to sort in Descending order
+
+print(numlist[5]) #get by index
 
 fruits = ['orange','apple','banana','pineapple','avacado']
 print(fruits[4])
