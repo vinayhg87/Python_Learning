@@ -1,3 +1,10 @@
+#tuples features:
+# tuples cannot be modified once created
+# cannot add or sort values in tuples
+# can accept duplicate values
+# tuples using round brackets 
+
+
 tuple1 = ('car', 'bike', 'truck','auto','ev','car','cycle')  # once tuple is created, it cannot be modified. 
 print(tuple1)
 print(tuple1.index('auto')) # provides the index of the tuple element

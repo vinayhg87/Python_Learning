@@ -1,3 +1,11 @@
+#Sets features:
+# sets has flower braces
+# it cannot have duplicate values
+# we can add new values and remove old values
+# it is randonly stored and no indexing (why? because, Python places elements for sets into memory slots based on their hash 
+# value rather than insertion sequence). this is done to get quick look ups.
+
+
 # sets are similar to dict by without key:value pair. its randomely stored and no idexing
 set1 = {'belagavi','hubli','bangalore','mangalore','mysore','tumkur', 'bangalore'}
 print(sorted(set1)) # sorting in ascending order

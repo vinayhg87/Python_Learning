@@ -1,3 +1,10 @@
+# Features of List:
+# it uses squrare braces
+# it can be fetched by index
+# we can add new values and duplicate values
+# we can delete values 
+# list is more flexible collection
+
 numlist = [1,2,6,4,7,8,12]
 
 #sorted(collection) (built-in function): Takes any collection (set, list, tuple) and returns a brand-new sorted list without modifying the original.
